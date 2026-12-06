@@ -25,6 +25,28 @@ export const apps: AppEntry[] = [
     repo: "https://github.com/serve-bd/serve",
   },
   {
+    slug: "kinora",
+    name: "Kinora",
+    tagline: "A beautiful, free video player",
+    description:
+      "Plays almost any video and turns your folders into a library with posters, plots and episode names. Links, live TV and torrents, Skip Intro, and streaming to your other computers.",
+    icon: "/apps/kinora/icon.png",
+    accent: "#01E5C4",
+    platforms: ["macOS", "Windows", "Linux"],
+    repo: "https://github.com/shahriyardx/kinora",
+  },
+  {
+    slug: "headroom",
+    name: "Headroom",
+    tagline: "A small, fast disk cleaner for developers",
+    description:
+      "Finds old node_modules, Python environments, build folders, Docker images, caches and big files. Tells you why each one is safe to remove, and deletes only what you confirm.",
+    icon: "/apps/headroom/icon.png",
+    accent: "#4CC38A",
+    platforms: ["macOS", "Windows", "Linux"],
+    repo: "https://github.com/shahriyardx/headroom",
+  },
+  {
     slug: "finx",
     name: "FinX",
     tagline: "Private, local-only money tracking",
